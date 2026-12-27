@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.1.0-preview.1</Version>
+    <Authors>hcj16783-sys</Authors>
+    <Product>QQ 群成员导出</Product>
+    <RepositoryUrl>https://github.com/hcj16783-sys/qq-group-member-exporter</RepositoryUrl>
+    <Copyright>Copyright (c) 2026 hcj16783-sys. PolyForm Noncommercial 1.0.0.</Copyright>
+    <DebugType>none</DebugType>
+    <AssemblyName>qq_ui_exporter</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Checks" />
+    <PackageReference Include="FlaUI.UIA3" Version="5.0.0" />
+  </ItemGroup>
+
+</Project>
